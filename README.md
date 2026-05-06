@@ -46,3 +46,4 @@ Results saved to `runs/detect/predict/`.
 - Architecture: YOLOv8n (nano) — optimized for speed on limited hardware
 - Input size: 640×640
 - Device: MPS (Apple Silicon); change `device` in `train.py` to `0` for CUDA or `"cpu"` otherwise
+# detect-technologies-assignment
