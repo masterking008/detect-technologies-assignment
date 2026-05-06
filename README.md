@@ -90,8 +90,8 @@ python webcam.py
 
 | | | |
 |---|---|---|
-| ![1](sample_outputs/1.jpg) | ![2](sample_outputs/2.jpg) | ![3](sample_outputs/3.jpg) |
-| ![4](sample_outputs/4.jpg) | ![5](sample_outputs/5.jpg) | ![6](sample_outputs/6.jpg) |
+| ![glove](sample_outputs/orig_1596467640506.jpg) | ![glove](sample_outputs/rf_gloves-113-_jpeg.rf.4cfd354b331d9e908f192d76be3c45ca.jpg) | ![glove](sample_outputs/rf_gloves-470-_jpeg.rf.941eb979509790735bde5551cf99b4f7.jpg) |
+| ![palm](sample_outputs/palm_1590146117750.jpg) | ![palm](sample_outputs/palm_1591580600194.jpg) | ![palm](sample_outputs/palm_1591588350659.jpg) |
 
 ## Model
 
